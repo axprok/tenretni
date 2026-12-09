@@ -7,6 +7,25 @@
         
 
         <link rel="stylesheet" type="text/css" href="../../../styles.css">
+
+        <style>
+.hidden-answer {
+  display: none;
+  color: green;
+  font-weight: bold;
+  margin-left: 5px;
+}
+
+.hover-word:hover + .hidden-answer {
+  display: inline;
+}
+
+.hover-word {
+  cursor: pointer;
+  border-bottom: 1px dotted blue;
+}
+</style>
+
         
     </head>
 
@@ -18,6 +37,43 @@
 	Marfa Kriukova's "Tale of the Pole" (1937): 
 	<br>the novina (a pseudo-folk epic) about Stalin's polar pilots and explorers who tame (re-educate) polar bears and Arctic climate.
 </p>
+
+<p>
+	<br>The great <span class="hover-word">chieftain Stalin</span><span class="hidden-answer"> The narrator represents Stalin the way medieval narrators of epics would represent Prince Vladimir.</span> summoned all his men unto a meeting,
+	<br>He hailed them all for meetings and discussion,
+	<br>He summoned all the wise men and the scholars,
+	<br>The glorious hero of the ice Ivan Longbeard,
+	<br>He called together his brave eagles, the arctic <span class="hover-word">pilot heroes</span><span class="hidden-answer">The narrator represents Stalin's pilots the way medieval narrator would represent epic warriors of Prince Vladimir</span>,
+	<br>And he spoke to them this speech:
+	<br>"Hail to ye, my champions brave and hero pilots,
+
+</p>
+
+<!--
+<span class="hover-area1"
+   onmouseover="showText()"
+   onmouseout="hideText()">
+   Move your mouse on the name of Stalin to reveal additional information
+</span>
+
+
+<p id="answer" class="hidden-text1">
+   The narrator represents Stalin the way medieval narrators of epics would represent Prince Vladimir.
+</p>
+
+<script>
+function showText() {
+  document.getElementById("answer").style.display = "block";
+}
+
+function hideText() {
+  document.getElementById("answer").style.display = "none";
+}
+</script>
+
+-->
+
+<a href="rusn250sr.html">Back</a>
 
 </body>
 

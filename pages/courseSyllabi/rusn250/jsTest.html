@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+  <!-- 
+  CSS code below
+  -->
+<style>
+
+.hover-word {
+  cursor: pointer;
+  border-bottom: 1px dotted blue;
+}
+
+.hidden-answer {
+  display: none;
+  color: green;
+  font-weight: bold;
+  margin-left: 5px;
+}
+</style>
+</head>
+
+<body>
+
+<p>
+  Peter the Great founded
+  <span class="hover-word">St. Petersburg</span>
+  <span class="hidden-answer">in 1703.</span>
+
+  He became
+  <span class="hover-word">Tsar of Russia</span>
+  <span class="hidden-answer">in 1682.</span>
+
+  His goal was to modernize
+  <span class="hover-word">Russia</span>
+  <span class="hidden-answer">and make it a European power.</span>
+</p>
+
+<script>
+document.querySelectorAll(".hover-word").forEach(word => {
+
+  const answer = word.nextElementSibling;
+
+  word.addEventListener("mouseenter", () => {
+    answer.style.display = "inline";
+  });
+
+  word.addEventListener("mouseleave", () => {
+    answer.style.display = "none";
+  });
+
+});
+</script>
+
+</body>
+</html>
